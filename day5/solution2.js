@@ -1,9 +1,8 @@
-function selectionSort(arr) {
-  for (let i = 0; i < arr.length-1; i++) {
+function selectionSort(arr){
+  for(let i=0; i<arr.length-1; i++){
     let minIndex = i;
-
-    for (let j = i + 1; j < arr.length; j++) {
-      if (arr[j] < arr[minIndex]) {
+    for(let j=i+1; j<arr.length; j++){
+      if(arr[j]<arr[minIndex]){
         minIndex = j;
       }
     }
@@ -13,4 +12,4 @@ function selectionSort(arr) {
   }
   return arr;
 }
-console.log(selectionSort([5, 4, 2, 1, 6, 3]));
+console.log(selectionSort([4, 3, 2, 7, 8, 5]));
