@@ -34,10 +34,12 @@ class MinStack{
 }
 
 const stack = new MinStack();
+stack.push(6);
+stack.push(4);
 stack.push(8);
-stack.push(3);
-stack.push(5);
-stack.push(3);
+stack.push(2);
+stack.push(2);
+console.log(stack);
 console.log("top:", stack.top());
 console.log("min", stack.getMin());
 
