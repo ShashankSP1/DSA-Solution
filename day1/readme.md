@@ -5,7 +5,6 @@ Input: [10, 20, 30, 40, 50]
 
 Output: 150
 
-
 Explain:
 1. Your approach.
 2. Time complexity.
